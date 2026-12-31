@@ -6,12 +6,12 @@ A 5-week guided project that takes you from "what is a limit order book?" to bui
 | Week | Theme | You will build |
 |---|---|---|
 | **1** | [Markets & Data](./Week1_Markets_and_Data) | Data pipeline, return/volatility analysis, order-book snapshot tool, first backtest |
-| 2 | Alpha & Backtesting Done Right | Momentum / mean-reversion / pairs strategies with an honest out-of-sample report |
-| 3 | HFT & Market Microstructure | Event-driven LOB simulator + short-horizon price-move classifier |
+| 2 | [Alpha & Backtesting Done Right](./Week2_Alpha_and_Backtesting) | Momentum / mean-reversion / pairs strategies with an honest out-of-sample report |
+| 3 | [HFT & Market Microstructure](./Week3_HFT_Microstructure) | Event-driven LOB simulator + short-horizon price-move classifier |
 | 4 | Market Making & Prediction Markets | Avellaneda–Stoikov market maker + calibration study on resolved markets |
 | 5 | **Capstone: Build a Trading Desk** | End-to-end strategy, scored on a hidden out-of-sample leaderboard |
 
-Week 2+ folders will be released at the start of each week.
+Week 4 and 5 folders will be released at the start of each week.
 
 ## Setup (do this before Week 1)
 

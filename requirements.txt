@@ -6,3 +6,4 @@ statsmodels>=0.14
 requests>=2.31
 yfinance>=0.2.40
 jupyterlab>=4.0
+scikit-learn>=1.3
